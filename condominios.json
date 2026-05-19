@@ -1,0 +1,54 @@
+
+{
+"Vila do conde":
+{
+
+"municipio" : "sao luis" ,
+"bloquear_vespera" : true ,
+"bloquear_feriados" : true ,
+"dias_proibidos": ["Sabados intermitentes", "domingo"]
+
+},
+
+"Fit one":
+{
+
+"municipio" : "sao luis" ,
+"bloquear_vespera" : true ,
+"bloquear_feriados" : true ,
+"dias_proibidos": ["Segundo Sabado","Quarto Sabado", "domingo" ]
+
+},
+
+"Fit vivare":
+{
+
+"municipio" : "sao luis",
+"bloquear_vespera" : false, 
+"bloquear_feriados" : true, 
+"dias_proibidos": ["primeiro sabado", "terceiro sabado", "domingo"]
+
+},
+
+"Gran Village Cohama":
+{
+
+"municipio" : "sao luis",
+"bloquear_vespera" : false, 
+"bloquear_feriados" : true, 
+"dias_proibidos": [ "Vespera de natal e ano novo" ,"domingo"]
+
+
+}, 
+
+"Green Park":
+{
+
+
+"municipio" : "sao luis",
+"bloquear_vespera" : false, 
+"bloquear_feriados" : true, 
+"dias_proibidos": [ ]
+
+}
+}
